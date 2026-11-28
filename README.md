@@ -1,11 +1,14 @@
 # Travel FX
 
-Travel currency converter for iOS and Android, built with Expo (SDK 58) and Expo Router.
+Travel currency converter and local trip wallet, built with Expo SDK 58 and Expo Router.
+
+**v0.1.0 — MIT-licensed source release.** Includes a browser preview; signed mobile
+builds and app-store distribution are not included. See [release notes](RELEASE.md).
 
 ## Run it
 
 ```bash
-npm install
+npm ci
 npx expo start
 ```
 
@@ -54,7 +57,7 @@ a web host would also need the `Cross-Origin-Embedder-Policy: credentialless` an
 - Bundle ID `com.example.travelfx` is a non-production placeholder; select an owned identifier before signing a store build.
 - App icon and splash images are still Expo's defaults.
 
-## Private v0.1 review
+## Trip wallet
 
 The Trip tab lists completed trips below the active trip (or the start-trip button).
 Open one to inspect its saved totals, category filters and expenses. Completed trips
@@ -68,7 +71,11 @@ See `REVIEW.md` for verified flows and remaining release limitations.
 
 ## Dependency security
 
-This candidate uses Expo SDK 58 with its matching React Native and Router versions.
+This release uses Expo SDK 58 with its matching React Native and Router versions.
 The lockfile and one scoped security override are documented in `DEPENDENCIES.md`.
 Run `npm audit` after a clean install to check the resolved dependency tree.
-The clean release snapshot has no development history or assistant-specific settings.
+This repository starts from a clean source snapshot with neutral commit metadata.
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 Travel FX contributors.

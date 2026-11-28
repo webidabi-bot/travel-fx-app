@@ -1,6 +1,6 @@
-# Travel FX v0.1 review candidate
+# Travel FX v0.1.0 validation notes
 
-Status: private review; no app publication or store submission.
+Public source release under MIT. No signed mobile binaries or store submission are included.
 
 ## Included
 
@@ -25,8 +25,7 @@ Optional image metadata was stripped without changing the icon's pixel data.
 
 The rates URL is a public, functioning service dependency and is intentionally
 retained, as are standard IANA city/time-zone names and ECB source attribution.
-A fresh source snapshot with neutral commit metadata is prepared separately;
-private development history is not part of that snapshot.
+This repository begins with a fresh source snapshot and neutral commit metadata.
 
 ## Verification
 
@@ -46,14 +45,14 @@ npm run web -- --port 8092
 Open http://127.0.0.1:8092/. Finish onboarding, start a trip, save an expense,
 then end the trip. Select it under Completed trips to inspect totals and expenses.
 
-## Before publication
+## Before mobile-store distribution
 
 - Validate real iOS/Android builds and devices: native alerts, background/foreground
   rate refresh, SQLite persistence and airplane-mode cold launch. JavaScript export
   and browser checks do not establish those native behaviors.
-- Finalize name, owned bundle identifiers, icons/splash, license, privacy text,
+- Finalize name, owned bundle identifiers, icons/splash, privacy text,
   signed builds and store metadata.
-- Publish from the clean source snapshot and review the final dependency audit.
+- Recheck the dependency audit and rate snapshot before building for distribution.
 
 The browser SQLite implementation remains alpha and requires COEP/COOP hosting
 headers. There is no account system or cloud trip sync in this candidate.
