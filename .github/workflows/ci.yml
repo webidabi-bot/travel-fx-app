@@ -26,3 +26,7 @@ jobs:
         run: node -e "require('@expo/fingerprint').createFingerprintAsync(process.cwd()).then(x => console.log(x.hash)).catch(e => { console.error(e); process.exitCode = 1; })"
       - name: Export platform JavaScript bundles
         run: npx expo export --platform all --output-dir output/export
+      - name: Build browser demo Worker
+        run: npm run build:demo
+      - name: Check browser demo hosting
+        run: npm run check:demo

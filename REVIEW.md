@@ -56,3 +56,20 @@ then end the trip. Select it under Completed trips to inspect totals and expense
 
 The browser SQLite implementation remains alpha and requires COEP/COOP hosting
 headers. There is no account system or cloud trip sync in this candidate.
+
+## Public browser demo — November 28, 2026
+
+The public demo is https://travel-fx.upperarbor1.chatgpt.site. It is served by a
+self-contained Worker with COEP/COOP headers; the initial static hosting path did
+not forward them and was replaced before handoff. The browser reported
+`crossOriginIsolated: true` with `SharedArrayBuffer` available.
+
+Live Chromium checks at 390 px cover onboarding, conversion, SQLite trip/expense
+creation, reload persistence, expense editing, ending a trip, and completed-trip
+review. Screenshots in `docs/screenshots/` use fictional sample records from the
+same app source in local preview. The production hosting check verifies every
+exported asset byte, SPA routes, headers, MIME type for WASM, HEAD, and 404/405
+handling. CI builds and checks this artifact on future pushes.
+
+The browser demo has no service worker or guaranteed offline cold start. Cached
+rates work after the app has loaded; clearing browser storage removes its wallet.

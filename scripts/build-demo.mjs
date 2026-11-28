@@ -13,7 +13,7 @@ function collect(directory) {
   for (const entry of readdirSync(directory, { withFileTypes: true })) {
     const filename = path.join(directory, entry.name);
     if (entry.isDirectory()) collect(filename);
-    else if (!entry.name.startsWith('_headers') && !entry.name.startsWith('_redirects')) {
+    else {
       assets['/' + path.relative(web, filename).split(path.sep).join('/')] = [
         types[path.extname(filename)] ?? 'application/octet-stream',
         readFileSync(filename).toString('base64'),
@@ -24,6 +24,7 @@ function collect(directory) {
 collect(web);
 rmSync('dist', { recursive: true, force: true });
 mkdirSync('dist/server', { recursive: true });
+writeFileSync('dist/server/package.json', '{"type":"module"}\n');
 writeFileSync('dist/server/index.js', `
 const assets = ${JSON.stringify(assets)};
 export default {
