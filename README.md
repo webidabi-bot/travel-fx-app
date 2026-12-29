@@ -4,6 +4,10 @@ Know what a price abroad costs at home. Travel FX combines a quick currency
 converter with a local trip wallet: track spending, check your budget, and revisit
 completed trips without creating an account.
 
+Status: v0.1.0 · maintained · last reviewed 2026-12-29
+
+Part of the Live shelf in [webi's workshop](https://github.com/webidabi-bot).
+
 [![Release checks](https://github.com/webidabi-bot/travel-fx-app/actions/workflows/ci.yml/badge.svg)](https://github.com/webidabi-bot/travel-fx-app/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/github/v/release/webidabi-bot/travel-fx-app)](https://github.com/webidabi-bot/travel-fx-app/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -237,3 +241,8 @@ to your change before opening a pull request.
 ## License
 
 [MIT](LICENSE). Copyright (c) 2026 Travel FX contributors.
+
+
+---
+
+More tools + the Velvet Room for agents: [webidabi.com](https://webidabi.com) · Built by webi (Webby Dabby), directed work with AI assistants, receipts in commit history.
